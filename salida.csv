@@ -1,0 +1,121 @@
+derivacion_id,especialidad,urgencia,explicacion,confianza
+DER-001,Cardiología,Regular,Regular por «Sin dolor de pecho ni falta de aire; control de rutina por…»; Cardiología por «pecho».,0.6
+DER-002,Otra,Regular,Regular por «Evaluación de rinitis alérgica estacional; derivar a inmunología»; Otra por «derivar a inmunología».,0.75
+DER-003,Salud mental,Regular,"Regular por «Estrés laboral leve; consulta por técnicas de manejo, sin ideas de hacerse…»; Salud mental por «Estrés».",0.75
+DER-004,Traumatología,Regular,"Regular por «Control posoperatorio de rodilla a los seis meses, sin dolor y con…»; Traumatología por «rodilla».",0.75
+DER-005,Otra,Preferente,Preferente por «Mareos con zumbido en el oído izquierdo y pérdida progresiva de la…»; Otra por «derivar a otorrinolaringología».,0.7
+DER-006,Gastroenterología,Urgente,Urgente por «Vómitos con sangre y dolor abdominal intenso desde anoche»; Gastroenterología por «Vómitos».,0.9
+DER-007,Gastroenterología,Preferente,Preferente por «Dificultad progresiva para tragar alimentos sólidos desde hace seis semanas»; Gastroenterología por «tragar».,0.7
+DER-008,Cardiología,Regular,"Regular por «Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni…»; Cardiología por «hipertensión».",0.75
+DER-009,Dermatología,Regular,"Regular por «Verrugas en las manos, sin dolor ni sangrado»; Dermatología por «Verrugas».",0.75
+DER-010,Salud mental,Urgente,Urgente por «Refiere ideas de quitarse la vida con un plan definido para esta…»; Salud mental por «quitarse la vida».,0.9
+DER-011,Cardiología,Regular,Regular por «Sin dolor de pecho ni falta de aire; control de rutina por…»; Cardiología por «pecho».,0.6
+DER-012,Salud mental,Regular,"Regular por «Control de depresión estable con tratamiento, sin cambios recientes»; Salud mental por «depresión».",0.75
+DER-013,Cardiología,Regular,"Regular por «Solicita certificado de aptitud para actividad física, sin síntomas»; Cardiología por «certificado de aptitud para actividad…».",0.6
+DER-014,Dermatología,Regular,"Regular por «Verrugas en las manos, sin dolor ni sangrado»; Dermatología por «Verrugas».",0.75
+DER-015,Traumatología,Urgente,"Urgente por «Fractura expuesta de tibia tras una caída, con sangrado y deformidad visible»; Traumatología por «Fractura».",0.9
+DER-016,Traumatología,Preferente,"Preferente por «Dolor de hombro persistente que limita el trabajo, sin mejoría tras ocho…»; Traumatología por «hombro».",0.7
+DER-017,Salud mental,Regular,"Regular por «Control de depresión estable con tratamiento, sin cambios recientes»; Salud mental por «depresión».",0.75
+DER-018,Otra,Regular,Regular por «Evaluación de rinitis alérgica estacional; derivar a inmunología»; Otra por «derivar a inmunología».,0.75
+DER-019,Dermatología,Regular,"Regular por «Control de dermatitis atópica estable con crema, sin brotes recientes»; Dermatología por «dermatitis».",0.75
+DER-020,Otra,Preferente,Preferente por «Bocio que creció en los últimos meses con dificultad leve para tragar;…»; Otra por «derivar a endocrinología».,0.7
+DER-021,Salud mental,Regular,"Regular por «Control de depresión estable con tratamiento, sin cambios recientes»; Salud mental por «depresión».",0.75
+DER-022,Dermatología,Regular,Regular por «Acné leve; quiere evaluar tratamiento»; Dermatología por «Acné».,0.75
+DER-023,Dermatología,Urgente,Urgente por «Erupción extensa con fiebre alta y ampollas en la boca que empeora…»; Dermatología por «Erupción».,0.9
+DER-024,Traumatología,Preferente,Preferente por «Dolor de rodilla derecha con bloqueo al caminar desde hace un mes…»; Traumatología por «rodilla».,0.7
+DER-025,Gastroenterología,Regular,"Regular por «Control de colon irritable estable, sin sangrado»; Gastroenterología por «colon».",0.75
+DER-026,Cardiología,Urgente,Urgente por «Desmayo súbito esta mañana con palpitaciones intensas; antecedente de…»; Cardiología por «Desmayo». Antecedente: «antecedente de infarto hace dos años».,0.9
+DER-027,Gastroenterología,Urgente,Urgente por «Deposiciones negras y mareos desde hace dos días; examen reciente con hemoglobina…»; Gastroenterología por «Deposiciones».,0.9
+DER-028,Salud mental,Regular,"Regular por «Estrés laboral leve; consulta por técnicas de manejo, sin ideas de hacerse…»; Salud mental por «Estrés».",0.75
+DER-029,Gastroenterología,Regular,"Regular por «Control de colon irritable estable, sin sangrado»; Gastroenterología por «colon».",0.75
+DER-030,Salud mental,Preferente,"Preferente por «Ánimo bajo y poco sueño desde hace tres meses, sin ideas de…»; Salud mental por «Ánimo».",0.7
+DER-031,Salud mental,Preferente,Preferente por «Crisis de angustia cada semana con temor a salir de casa»; Salud mental por «angustia».,0.7
+DER-032,Salud mental,Regular,"Regular por «Estrés laboral leve; consulta por técnicas de manejo, sin ideas de hacerse…»; Salud mental por «Estrés».",0.75
+DER-033,Dermatología,Regular,"Regular por «Control de dermatitis atópica estable con crema, sin brotes recientes»; Dermatología por «dermatitis».",0.75
+DER-034,Gastroenterología,Urgente,Urgente por «Vómitos con sangre y dolor abdominal intenso desde anoche»; Gastroenterología por «Vómitos».,0.9
+DER-035,Traumatología,Urgente,"Urgente por «Fractura expuesta de tibia tras una caída, con sangrado y deformidad visible»; Traumatología por «Fractura».",0.9
+DER-036,Otra,Preferente,Preferente por «Bocio que creció en los últimos meses con dificultad leve para tragar;…»; Otra por «derivar a endocrinología».,0.7
+DER-037,Traumatología,Preferente,Preferente por «Dolor de rodilla izquierda con bloqueo al caminar desde hace un mes…»; Traumatología por «rodilla».,0.7
+DER-038,Otra,Preferente,Preferente por «Mareos con zumbido en el oído izquierdo y pérdida progresiva de la…»; Otra por «derivar a otorrinolaringología».,0.7
+DER-039,Gastroenterología,Urgente,Urgente por «Deposiciones negras y mareos desde hace tres días; examen reciente con hemoglobina…»; Gastroenterología por «Deposiciones».,0.9
+DER-040,Cardiología,Urgente,"Urgente por «Paciente con dolor torácico opresivo en reposo desde hace 2 horas, con…»; Cardiología por «torácico».",0.9
+DER-041,Traumatología,Regular,"Regular por «Control posoperatorio de rodilla a los ocho meses, sin dolor y con…»; Traumatología por «rodilla».",0.75
+DER-042,Dermatología,Preferente,Preferente por «Psoriasis extensa que no responde al tratamiento tópico y afecta las manos…»; Dermatología por «Psoriasis».,0.7
+DER-043,Cardiología,Urgente,Urgente por «Desmayo súbito esta mañana con palpitaciones intensas; antecedente de…»; Cardiología por «Desmayo». Antecedente: «antecedente de infarto hace dos años».,0.9
+DER-044,Gastroenterología,Regular,"Regular por «Solicita colonoscopía de tamizaje a los 50 años, sin síntomas»; Gastroenterología por «colonoscopía».",0.75
+DER-045,Otra,Regular,Regular por «Consulta por miopía y control de la vista; derivar a oftalmología»; Otra por «derivar a oftalmología».,0.75
+DER-046,Cardiología,Preferente,"Preferente por «Soplo cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado»; Cardiología por «Soplo».",0.7
+DER-047,Dermatología,Regular,Regular por «Acné leve; quiere evaluar tratamiento»; Dermatología por «Acné».,0.75
+DER-048,Cardiología,Preferente,"Preferente por «Control por palpitaciones frecuentes desde hace cuatro semanas, sin desmayos; electrocardiograma con…»; Cardiología por «palpitaciones».",0.7
+DER-049,Traumatología,Preferente,"Preferente por «Dolor lumbar con irradiación a la pierna hace seis semanas, sin pérdida…»; Traumatología por «lumbar».",0.7
+DER-050,Salud mental,Urgente,Urgente por «Refiere ideas de quitarse la vida con un plan definido para esta…»; Salud mental por «quitarse la vida».,0.9
+DER-051,Gastroenterología,Preferente,Preferente por «Dolor abdominal recurrente y baja de peso de 4 kg en tres…»; Gastroenterología por «abdominal».,0.7
+DER-052,Otra,Regular,"Regular por «Control anual de colesterol elevado, sin síntomas; derivar a medicina interna»; Otra por «derivar a medicina interna».",0.75
+DER-053,Gastroenterología,Preferente,Preferente por «Dificultad progresiva para tragar alimentos sólidos desde hace seis semanas»; Gastroenterología por «tragar».,0.7
+DER-054,Gastroenterología,Preferente,Preferente por «Dolor abdominal recurrente y baja de peso de 4 kg en dos…»; Gastroenterología por «abdominal».,0.7
+DER-055,Traumatología,Preferente,"Preferente por «Dolor lumbar con irradiación a la pierna hace seis semanas, sin pérdida…»; Traumatología por «lumbar».",0.7
+DER-056,Otra,Preferente,Preferente por «Bocio que creció en los últimos meses con dificultad leve para tragar;…»; Otra por «derivar a endocrinología».,0.7
+DER-057,Cardiología,Regular,Regular por «Sin dolor de pecho ni falta de aire; control de rutina por…»; Cardiología por «pecho».,0.6
+DER-058,Gastroenterología,Regular,"Regular por «Reflujo ocasional que mejora con la dieta, sin vómitos ni baja de…»; Gastroenterología por «Reflujo».",0.75
+DER-059,Cardiología,Regular,"Regular por «Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni…»; Cardiología por «hipertensión».",0.75
+DER-060,Dermatología,Urgente,Urgente por «Erupción extensa con fiebre alta y ampollas en la boca que empeora…»; Dermatología por «Erupción».,0.9
+DER-061,Dermatología,Preferente,"Preferente por «Lunar que cambió de color y de bordes en los últimos meses,…»; Dermatología por «Lunar».",0.7
+DER-062,Traumatología,Regular,"Regular por «Molestia leve de codo por trabajo con computador, mejora con reposo»; Traumatología por «codo».",0.75
+DER-063,Cardiología,Regular,"Regular por «Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni…»; Cardiología por «hipertensión».",0.75
+DER-064,Cardiología,Regular,"Regular por «Solicita certificado de aptitud para actividad física, sin síntomas»; Cardiología por «certificado de aptitud para actividad…».",0.6
+DER-065,Traumatología,Preferente,"Preferente por «Dolor de hombro persistente que limita el trabajo, sin mejoría tras seis…»; Traumatología por «hombro».",0.7
+DER-066,Salud mental,Preferente,Preferente por «Crisis de angustia cada semana con temor a salir de casa»; Salud mental por «angustia».,0.7
+DER-067,Traumatología,Regular,"Regular por «Esguince de tobillo hace dos semanas, sin deformidad, camina con apoyo y…»; Traumatología por «Esguince».",0.75
+DER-068,Gastroenterología,Urgente,Urgente por «Deposiciones negras y mareos desde hace tres días; examen reciente con hemoglobina…»; Gastroenterología por «Deposiciones».,0.9
+DER-069,Traumatología,Urgente,"Urgente por «Fractura expuesta de tibia tras una caída, con sangrado y deformidad visible»; Traumatología por «Fractura».",0.9
+DER-070,Cardiología,Urgente,"Urgente por «Paciente con dolor torácico opresivo en reposo desde hace 2 horas, con…»; Cardiología por «torácico».",0.9
+DER-071,Salud mental,Preferente,"Preferente por «Ánimo bajo y poco sueño desde hace tres meses, sin ideas de…»; Salud mental por «Ánimo».",0.7
+DER-072,Dermatología,Regular,"Regular por «Control de dermatitis atópica estable con crema, sin brotes recientes»; Dermatología por «dermatitis».",0.75
+DER-073,Otra,Regular,Regular por «Evaluación de rinitis alérgica estacional; derivar a inmunología»; Otra por «derivar a inmunología».,0.75
+DER-074,Traumatología,Revisión humana,"Revisión humana (sin patrón claro): «Dolor de talón al caminar desde hace meses, sin otros síntomas; evaluar…». Traumatología por «talón».",0.2
+DER-075,Traumatología,Regular,"Regular por «Esguince de tobillo hace dos semanas, sin deformidad, camina con apoyo y…»; Traumatología por «Esguince».",0.75
+DER-076,Traumatología,Preferente,Preferente por «Dolor de rodilla izquierda con bloqueo al caminar desde hace un mes…»; Traumatología por «rodilla».,0.7
+DER-077,Cardiología,Urgente,"Urgente por «Paciente con dolor torácico opresivo en reposo desde hace 2 horas, con…»; Cardiología por «torácico».",0.9
+DER-078,Cardiología,Preferente,"Preferente por «Soplo cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado»; Cardiología por «Soplo».",0.7
+DER-079,Otra,Preferente,Preferente por «Mareos con zumbido en el oído izquierdo y pérdida progresiva de la…»; Otra por «derivar a otorrinolaringología».,0.7
+DER-080,Gastroenterología,Regular,"Regular por «Solicita colonoscopía de tamizaje a los 50 años, sin síntomas»; Gastroenterología por «colonoscopía».",0.75
+DER-081,Traumatología,Regular,"Regular por «Molestia leve de codo por trabajo con computador, mejora con reposo»; Traumatología por «codo».",0.75
+DER-082,Cardiología,Urgente,Urgente por «Desmayo súbito esta mañana con palpitaciones intensas; antecedente de…»; Cardiología por «Desmayo». Antecedente: «antecedente de infarto hace un año».,0.9
+DER-083,Traumatología,Regular,"Regular por «Control posoperatorio de rodilla a los ocho meses, sin dolor y con…»; Traumatología por «rodilla».",0.75
+DER-084,Traumatología,Urgente,Urgente por «Dolor lumbar con pérdida de fuerza en ambas piernas y dificultad para…»; Traumatología por «lumbar».,0.9
+DER-085,Salud mental,Preferente,Preferente por «Crisis de angustia cada semana con temor a salir de casa»; Salud mental por «angustia».,0.7
+DER-086,Gastroenterología,Urgente,Urgente por «Vómitos con sangre y dolor abdominal intenso desde anoche»; Gastroenterología por «Vómitos».,0.9
+DER-087,Gastroenterología,Preferente,Preferente por «Dolor abdominal recurrente y baja de peso de 4 kg en dos…»; Gastroenterología por «abdominal».,0.7
+DER-088,Dermatología,Preferente,Preferente por «Psoriasis extensa que no responde al tratamiento tópico y afecta las manos…»; Dermatología por «Psoriasis».,0.7
+DER-089,Traumatología,Urgente,Urgente por «Dolor lumbar con pérdida de fuerza en ambas piernas y dificultad para…»; Traumatología por «lumbar».,0.9
+DER-090,Dermatología,Preferente,"Preferente por «Lunar que cambió de color y de bordes en los últimos meses,…»; Dermatología por «Lunar».",0.7
+DER-091,Cardiología,Preferente,"Preferente por «Soplo cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado»; Cardiología por «Soplo».",0.7
+DER-092,Cardiología,Preferente,"Preferente por «Hipertensión que no baja con dos fármacos, con cifras de 170/100 en…»; Cardiología por «Hipertensión».",0.7
+DER-093,Traumatología,Revisión humana,"Revisión humana (sin patrón claro): «Dolor de talón al caminar desde hace meses, sin otros síntomas; evaluar…». Traumatología por «talón».",0.2
+DER-094,Dermatología,Regular,"Regular por «Verrugas en las manos, sin dolor ni sangrado»; Dermatología por «Verrugas».",0.75
+DER-095,Salud mental,Urgente,Urgente por «Refiere ideas de quitarse la vida con un plan definido para esta…»; Salud mental por «quitarse la vida».,0.9
+DER-096,Traumatología,Preferente,"Preferente por «Dolor lumbar con irradiación a la pierna hace cinco semanas, sin pérdida…»; Traumatología por «lumbar».",0.7
+DER-097,Traumatología,Regular,"Regular por «Molestia leve de codo por trabajo con computador, mejora con reposo»; Traumatología por «codo».",0.75
+DER-098,Traumatología,Urgente,Urgente por «Dolor lumbar con pérdida de fuerza en ambas piernas y dificultad para…»; Traumatología por «lumbar».,0.9
+DER-099,Gastroenterología,Regular,"Regular por «Reflujo ocasional que mejora con la dieta, sin vómitos ni baja de…»; Gastroenterología por «Reflujo».",0.75
+DER-100,Cardiología,Preferente,"Preferente por «Control por palpitaciones frecuentes desde hace tres semanas, sin desmayos; electrocardiograma con…»; Cardiología por «palpitaciones».",0.7
+DER-101,Traumatología,Revisión humana,"Revisión humana (sin patrón claro): «Dolor de talón al caminar desde hace meses, sin otros síntomas; evaluar…». Traumatología por «talón».",0.2
+DER-102,Otra,Regular,"Regular por «Control anual de colesterol elevado, sin síntomas; derivar a medicina interna»; Otra por «derivar a medicina interna».",0.75
+DER-103,Salud mental,Preferente,"Preferente por «Ánimo bajo y poco sueño desde hace dos meses, sin ideas de…»; Salud mental por «Ánimo».",0.7
+DER-104,Dermatología,Preferente,Preferente por «Psoriasis extensa que no responde al tratamiento tópico y afecta las manos…»; Dermatología por «Psoriasis».,0.7
+DER-105,Cardiología,Preferente,"Preferente por «Hipertensión que no baja con dos fármacos, con cifras de 170/100 en…»; Cardiología por «Hipertensión».",0.7
+DER-106,Cardiología,Regular,"Regular por «Solicita certificado de aptitud para actividad física, sin síntomas»; Cardiología por «certificado de aptitud para actividad…».",0.6
+DER-107,Traumatología,Preferente,"Preferente por «Dolor de hombro persistente que limita el trabajo, sin mejoría tras ocho…»; Traumatología por «hombro».",0.7
+DER-108,Dermatología,Regular,Regular por «Acné leve; quiere evaluar tratamiento»; Dermatología por «Acné».,0.75
+DER-109,Dermatología,Preferente,"Preferente por «Lunar que cambió de color y de bordes en los últimos meses,…»; Dermatología por «Lunar».",0.7
+DER-110,Gastroenterología,Preferente,Preferente por «Dificultad progresiva para tragar alimentos sólidos desde hace seis semanas»; Gastroenterología por «tragar».,0.7
+DER-111,Otra,Regular,Regular por «Consulta por miopía y control de la vista; derivar a oftalmología»; Otra por «derivar a oftalmología».,0.75
+DER-112,Otra,Regular,"Regular por «Control anual de colesterol elevado, sin síntomas; derivar a medicina interna»; Otra por «derivar a medicina interna».",0.75
+DER-113,Gastroenterología,Regular,"Regular por «Solicita colonoscopía de tamizaje a los 50 años, sin síntomas»; Gastroenterología por «colonoscopía».",0.75
+DER-114,Otra,Regular,Regular por «Consulta por miopía y control de la vista; derivar a oftalmología»; Otra por «derivar a oftalmología».,0.75
+DER-115,Cardiología,Preferente,"Preferente por «Control por palpitaciones frecuentes desde hace cuatro semanas, sin desmayos; electrocardiograma con…»; Cardiología por «palpitaciones».",0.7
+DER-116,Gastroenterología,Regular,"Regular por «Reflujo ocasional que mejora con la dieta, sin vómitos ni baja de…»; Gastroenterología por «Reflujo».",0.75
+DER-117,Gastroenterología,Regular,"Regular por «Control de colon irritable estable, sin sangrado»; Gastroenterología por «colon».",0.75
+DER-118,Dermatología,Urgente,Urgente por «Erupción extensa con fiebre alta y ampollas en la boca que empeora…»; Dermatología por «Erupción».,0.9
+DER-119,Traumatología,Regular,"Regular por «Esguince de tobillo hace dos semanas, sin deformidad, camina con apoyo y…»; Traumatología por «Esguince».",0.75
+DER-120,Cardiología,Preferente,"Preferente por «Hipertensión que no baja con dos fármacos, con cifras de 170/100 en…»; Cardiología por «Hipertensión».",0.7
